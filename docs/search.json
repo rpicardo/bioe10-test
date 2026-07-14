@@ -1,0 +1,219 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Introduction to Biomedicine for Engineers",
+    "section": "",
+    "text": "Sources:\n\nTerry Johnson, Biological Transport Phenomena https://www.terrydjohnson.com/teaching",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Index</span>"
+    ]
+  },
+  {
+    "objectID": "1_dermagraft/random_walk.html",
+    "href": "1_dermagraft/random_walk.html",
+    "title": "3  Random walk",
+    "section": "",
+    "text": "3.1 Mean displacement\nLet’s consider the simplest situation of diffusion. Let’s consider a single particle moving along a 1D line, the \\(x\\)-axis. Let’s assume that\nThis motion is completely random. You can imagine that, at each step, the particle “flips a coin” to decide its next movement. Mathematically, you can describe this as an \\(i\\)th step\n\\[\n\\Delta x_i =\n\\begin{cases}\n+ \\delta & \\text{with probability} \\ 0.5 \\\\\n- \\delta & \\text{with probability} \\ 0.5\n\\end{cases}\n\\]\nSuppose the particle starts at \\(x_0 = 0\\). Where is the particle after one time step? Well, we know it takes a step \\(\\Delta x_1\\), so it should be at position \\(x(1) = \\Delta x_1\\). What about after two time steps? From its current position, it takes another step \\(\\Delta x_2\\), so it should be at \\(x(2) = \\Delta x_1+\\Delta x_2\\). Repeat this logic over \\(n\\) time steps, and we get \\[\nx(n) = \\Delta x_1 + \\Delta x_2 + \\cdots + \\Delta x_n.\n\\]\nOf course, one particle isn’t enough to model diffusion. We usually consider a “large” number \\(N\\) of particles at a time. What is the average position, or mean displacement \\(\\langle x(t) \\rangle\\) of these particles?\nFirst, we have to consider how much a single particle moves for each time step. This is \\(\\Delta x_i\\). Since \\(\\Delta x_i\\) has a 50% chance of being \\(+\\delta\\) and a 50% chance of being \\(-\\delta\\), then on average, \\[\n\\langle \\Delta x_i \\rangle = 0.5 (+\\delta) + 0.5 (-\\delta) = 0.\n\\] So, this particle “does not move” on average. So if this particle starts at \\(x_0=0\\) and does not move from this position on average, then it should stay where it was originally: \\[\n\\langle x(t) \\rangle = \\langle \\Delta x_1 \\rangle + \\langle \\Delta x_2 \\rangle + \\cdots + \\langle \\Delta x_t \\rangle = 0.\n\\] You can imagine that if we have \\(N\\) copies of the same particle, then half of them would be on the left of \\(x=0\\) and half of them would be on the right.",
+    "crumbs": [
+      "Dermagraft",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Random walk</span>"
+    ]
+  },
+  {
+    "objectID": "1_dermagraft/random_walk.html#mean-square-displacement",
+    "href": "1_dermagraft/random_walk.html#mean-square-displacement",
+    "title": "3  Random walk",
+    "section": "3.2 Mean square displacement",
+    "text": "3.2 Mean square displacement\nThe mean displacement doesn’t tell us much about where these particles end up after time \\(t\\). We expect that these particles should spread out over time. To capture this spread, we need to compute the mean squared displacement:\n\\[\n\\langle x^2(n) \\rangle = \\left\\langle (\\Delta x_1 + \\cdots + \\Delta x_n)^2 \\right\\rangle.\n\\]\nAt first, this looks daunting. How would you compute the sum of \\(n\\) terms?\n\n\n\n\n\n\nTip\n\n\n\nOne principle to follow as an engineer is to break down complicated problems into easier subproblems.\n\n\nHere’s a way you can apply this principle. First, distribute the sum of \\(\\Delta x_i\\) over another sum, like so:\n\\[\\begin{align*}\n(\\Delta x_1+\\cdots+\\Delta x_n)^2 &= \\Delta x_1 (\\Delta x_1 + \\cdots + \\Delta x_n) \\\\\n&+ \\Delta x_2 (\\Delta x_1 + \\cdots + \\Delta x_n) \\\\\n&+ \\cdots \\\\\n&+ \\Delta x_n (\\Delta x_1 + \\cdots + \\Delta x_n).\n\\end{align*}\\]\nThen, evaluate the first subproblem. \\[\n\\langle \\Delta x_1 (\\Delta x_1 + \\cdots + \\Delta x_n) \\rangle = \\langle \\Delta x_1^2 \\rangle + \\langle \\Delta x_1 \\Delta x_2 \\rangle + \\cdots + \\langle \\Delta x_1 \\Delta x_n \\rangle.\n\\] What’s the first term? Since \\(\\Delta x_1\\) can equal either \\(\\delta\\) or \\(-\\delta\\), then \\(\\Delta x_1^2\\) should always equal \\(\\delta^2\\). So, \\(\\langle \\Delta x_1^2 \\rangle = \\delta^2\\).\nWhat about the rest of the terms? Let’s look at \\(\\langle \\Delta x_1\\Delta x_2 \\rangle\\). Remember that \\(\\Delta x_1\\) and \\(\\Delta x_2\\) are independent. That means if there’s a 50% chance that \\(\\Delta x_1 = \\delta\\) and a 50% chance that \\(\\Delta x_2 = \\delta\\), then there’s a \\((1/2)^2 = 25\\%\\) chance that \\((\\Delta x_1, \\Delta x_2) = (\\delta, \\delta)\\) at the same time. Repeat this analysis for every outcome, and you’ll get\n\\[\n(\\Delta x_1, \\Delta x_2) = \\begin{cases}\n    (+\\delta,+\\delta) & \\text{w.p. 25\\%} \\\\\n    (-\\delta,+\\delta) & \\text{w.p. 25\\%} \\\\\n    (+\\delta,-\\delta) & \\text{w.p. 25\\%} \\\\\n    (-\\delta,-\\delta) & \\text{w.p. 25\\%} \\\\\n\\end{cases}\n\\]\nWhen you multiply them together, \\[\n\\Delta x_1\\Delta x_2 = \\begin{cases}\n    \\delta^2 & \\text{w.p. 50\\%} \\\\\n    -\\delta^2 & \\text{w.p. 50\\%} \\\\\n\\end{cases}\n\\] which means \\(\\langle \\Delta x_1\\Delta x_2 \\rangle = 0.5 (+\\delta^2) + 0.5 (-\\delta^2) = 0\\). This means that \\[\n\\langle \\Delta x_1 \\Delta x_2 \\rangle = \\langle \\Delta x_1 \\Delta x_3 \\rangle = \\cdots = \\langle \\Delta x_1 \\Delta x_n \\rangle = 0\n\\] as well. Why? Because you can replace \\(\\Delta x_2\\) with any other \\(\\Delta x_i\\), so long as \\(i\\) is not one. This trick helps us makes this much easier.\nThis means \\[\n\\langle \\Delta x_1 (\\Delta x_1 + \\cdots + \\Delta x_N) \\rangle = \\delta^2.\n\\] You can use the same trick again for all other subproblems! Since you can replace \\(\\Delta x_1\\) with any other \\(\\Delta x_i\\) without disturbing the reasoning, then \\[\n\\langle (\\Delta x_1+\\cdots+\\Delta x_n)^2 \\rangle = \\delta^2 + \\delta^2 + \\cdots + \\delta^2 = n\\delta^2.\n\\] Finally, we have \\[\n\\langle x(n) \\rangle = n \\delta^2.\n\\]\nLet’s try to relate our results to time. If every step takes the same time \\(\\tau\\), then the total time to take \\(n\\) steps is \\(t = n\\tau\\). So, \\[\n\\langle x^2(n) \\rangle = \\frac{\\delta^2}{\\tau} \\, t.\n\\] Let’s define the diffusion coefficient \\(D = \\delta^2/(2\\tau)\\) so that \\[\n\\langle x^2(n) \\rangle = 2Dt.\n\\] Why the 2 in the denominator? This is to reflect the fact that we only allowed the particles to move in two directions. Notice that \\(D \\equiv \\text{length}^2/\\text{time}\\)!\nWe can extend this easily to multiple dimensions. If we assume the particle diffuses equally in two dimensions \\(x\\) and \\(y\\), then \\[\n\\langle r^2 \\rangle = \\langle x^2 \\rangle + \\langle y^2 \\rangle = 4Dt.\n\\]\n\n\n\n\n\n\nImportant 3.1: Random walk\n\n\n\nFor an \\(n\\)-dimensional particle that starts at \\(\\mathbf r = \\mathbf 0\\) and moves with equal probability in all directions independently of previous steps, the mean squared displacement is \\[\\langle x^2 \\rangle = 2nDt \\qquad (n = 1, 2, 3)\\]",
+    "crumbs": [
+      "Dermagraft",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Random walk</span>"
+    ]
+  },
+  {
+    "objectID": "1_dermagraft/random_walk.html#optional-central-limit-theorem",
+    "href": "1_dermagraft/random_walk.html#optional-central-limit-theorem",
+    "title": "3  Random walk",
+    "section": "3.3 (Optional) Central limit theorem",
+    "text": "3.3 (Optional) Central limit theorem",
+    "crumbs": [
+      "Dermagraft",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Random walk</span>"
+    ]
+  },
+  {
+    "objectID": "1_dermagraft/ficks-first-law.html",
+    "href": "1_dermagraft/ficks-first-law.html",
+    "title": "4  Fick’s first law",
+    "section": "",
+    "text": "We’re interested in how O2 moves through water. We would like to derive an equation that describes the concentration of O2 as a function of time and space.\nWhat is concentration? \\(\\# O2/\\text{volume}\\)\nWhat are the units? \\(\\frac{mole, g}{m^3, mL}\\)\nBut, we are interested in the movement of a solute in space and time. We need the concept of FLUX.\nImagine a 2D plane:\nFlux describes the amount (# of molecules) that pass through that plane per unit time.\nWhat are the units? \\(\\frac{moles}{m^2 \\cdot s}\\)\nBefore we derive the equation up front, let’s just tell you what Fick’s first law is.\nFick’s first law: \\[J = - D \\frac{dC}{dx}\\] where \\(J\\) = flux;\n\\(C(x,t)\\) = concentration profile;\n\\(D\\) = diffusion coefficient.\nWhat are the dimensions for \\(D\\)?",
+    "crumbs": [
+      "Dermagraft",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Fick's first law</span>"
+    ]
+  },
+  {
+    "objectID": "1_dermagraft/dermagraft-derivation.html",
+    "href": "1_dermagraft/dermagraft-derivation.html",
+    "title": "5  Dermagraft derivation",
+    "section": "",
+    "text": "5.1 Consider the problem of growing an artificial layer of skin in a dish (Dermagraft)",
+    "crumbs": [
+      "Dermagraft",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Dermagraft derivation</span>"
+    ]
+  },
+  {
+    "objectID": "1_dermagraft/dermagraft-derivation.html#consider-the-problem-of-growing-an-artificial-layer-of-skin-in-a-dish-dermagraft",
+    "href": "1_dermagraft/dermagraft-derivation.html#consider-the-problem-of-growing-an-artificial-layer-of-skin-in-a-dish-dermagraft",
+    "title": "5  Dermagraft derivation",
+    "section": "",
+    "text": "5.1.1 Derivation of the Dimensionless Equation for the 1D Reaction-Diffusion System\nConsider the steady-state 1D reaction-diffusion equation with a constant reaction rate R :\n\\[\nD \\frac{d^2 C(x)}{dx^2} = R\n\\]\nwhere: - C(x) is the concentration of the substance at position x , - D is the diffusion coefficient, - R is the constant reaction rate.\n\n\n5.1.2 Step 1: Solve the Steady-State Equation (no time dependence)\nWe begin by solving the steady-state equation. The equation can be rewritten as:\n\\[\n\\frac{d^2 C(x)}{dx^2} = \\frac{R}{D}\n\\]\nThis is a second-order ordinary differential equation (ODE). Integrating with respect to x , we obtain:\n\\[\n\\frac{dC(x)}{dx} = \\frac{R}{D}x + C_1\n\\]\nwhere \\(C_1\\) is an integration constant. Integrating again with respect to x , we get:\n\\[\nC(x) = \\frac{R}{2D}x^2 + C_1x + C_2\n\\]\nwhere \\(C_2\\) is another integration constant.\n\n\n5.1.3 Step 2: Apply Boundary Conditions\nTo determine the constants \\(C_1\\) and \\(C_2\\) , we apply the boundary conditions: 1. \\(\\frac{dC}{dx}(0) = 0\\) (no flux at x = 0 ), 2. \\(C(L) = C_0\\) (concentration at x = L is C_0 ).\n\n5.1.3.1 Applying \\(\\frac{dC}{dx}(0) = 0\\) :\n\\[\n\\frac{dC}{dx} = \\frac{R}{D}x + C_1\n\\]\nAt x = 0 :\n\\[\n\\frac{R}{D} \\cdot 0 + C_1 = 0 \\quad \\Rightarrow \\quad C_1 = 0\n\\]\nSo the solution simplifies to:\n\\[\nC(x) = \\frac{R}{2D}x^2 + C_2\n\\]\n\n\n5.1.3.2 Applying \\(C(L) = C_0\\) :\nAt x = L :\n\\[\nC_0 = \\frac{R}{2D}L^2 + C_2\n\\]\nSolving for C_2 :\n\\[\nC_2 = C_0 - \\frac{R}{2D}L^2\n\\]\nThus, the steady-state solution is:\n\\[\nC(x) = \\frac{R}{2D}x^2 + C_0 - \\frac{R}{2D}L^2\n\\]\n\n\n\n5.1.4 Step 3: Non-Dimensionalization\nThe equation above is correct, but doesn’t give us much insight into how the important parameters (thickness of dermagraft, concentration of oxygen in media, diffusion constant, and reaction rate) control diffusion. Non-dimensional analysis can be very useful for this.\nTo non-dimensionalize the equation, we introduce dimensionless variables: - \\(\\xi = \\frac{x}{L}\\) (dimensionless spatial coordinate), - \\(\\frac{C(x)}{C_0}\\) (dimensionless concentration).\nSubstituting these into the solution:\n\\[\n\\frac{C(x)}{C_0} = \\frac{\\frac{R}{2D}x^2 + C_0 - \\frac{R}{2D}L^2}{C_0}\n\\]\nSimplifying:\n\\[\n\\frac{C(x)}{C_0} = 1 - \\frac{R L^2}{2D C_0} \\left( 1 - \\left(\\frac{x}{L}\\right)^2 \\right)\n\\]\n\n\n5.1.5 Step 4: Define Dimensionless Parameter\nWe can define a dimensionless parameter Thiele as:\n\\[\nThiele = \\frac{R L^2}{2D C_0}\n\\]\nAnd re-write the equation in non-dimensional form:\n\\[\n\\frac{C(x)}{C_0} = 1 - Thiele \\left( 1 - \\left(\\xi\\right)^2 \\right)\n\\]",
+    "crumbs": [
+      "Dermagraft",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Dermagraft derivation</span>"
+    ]
+  },
+  {
+    "objectID": "2_lateral-flow-assay/2_lateral-flow-assay.html",
+    "href": "2_lateral-flow-assay/2_lateral-flow-assay.html",
+    "title": "Lateral flow assay",
+    "section": "",
+    "text": "hello?",
+    "crumbs": [
+      "Lateral flow assay"
+    ]
+  },
+  {
+    "objectID": "2_lateral-flow-assay/antibody_binding.html",
+    "href": "2_lateral-flow-assay/antibody_binding.html",
+    "title": "6  Antibodies",
+    "section": "",
+    "text": "6.1 Immunoassays\nImmunoassays take advantage of antibody-antigen binding.",
+    "crumbs": [
+      "Lateral flow assay",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Antibodies</span>"
+    ]
+  },
+  {
+    "objectID": "2_lateral-flow-assay/antibody_binding.html#immunoassays",
+    "href": "2_lateral-flow-assay/antibody_binding.html#immunoassays",
+    "title": "6  Antibodies",
+    "section": "",
+    "text": "6.1.1 ELISAs\nAn enzyme-linked immunosorbent assay (ELISA) is a bioassay technique for detecting and quantifying antigen present in a sample.\nAntigen is immobilized on a surface and then conjugated with an antibody that is linked to an enzyme.\nDetection is achieved by measuring the enzyme activity through the reaction with a substrate, which yields a quantifiable product.\nThe most critical element of the detection strategy is the specificity of antibody–antigen interaction.\n\nIn a direct ELISA,\n\nthe specificity of the primary antibody is very important.\nPROS: minimum procedure, avoids cross-reactivity from the secondary antibody\nrequires labeling of all primary antibodies - high cost; not every antibody is suitable for labeling\n\nIndirect and sandwich assays\n\nFlexibility – a wide variety of labeled secondary antibodies are available commercially\nEconomical – fewer labeled antibodies are required\nSensitivity – more than one labeled antibody can bind the primary antibody because each primary antibody contains several epitopes.\nMaximum immunoreactivity – no label interferes with the sites on the primary antibody",
+    "crumbs": [
+      "Lateral flow assay",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Antibodies</span>"
+    ]
+  },
+  {
+    "objectID": "2_lateral-flow-assay/antibody_binding.html#antibody-binding",
+    "href": "2_lateral-flow-assay/antibody_binding.html#antibody-binding",
+    "title": "6  Antibodies",
+    "section": "6.2 Antibody binding",
+    "text": "6.2 Antibody binding\nAntibody Ab + Antigen Ag = Complex C.\nThis can be thought of as “on” and “off” (\\(k_\\text{on}\\), \\(k_\\text{off}\\)). Sometimes people use “forward” and “reverse” (\\(k_f, k_r\\)).\nWhat is the rate of formation of the Ab:Ag complex?\n\\[\n\\frac{d\\text{[C]}}{dt} = k_\\text{on} \\text{[Ab]} \\text{[Ag]} - k_\\text{off} \\text{[C]}\n\\]\nAt steady state, \\({d\\text{[C]}}/{dt} = 0\\), so\n\\[\\begin{gather*}\nk_\\text{on} \\text{[Ab]} \\text{[Ag]} = k_\\text{off} \\text{[C]} \\\\\n\\frac{ k_\\text{off} }{ k_\\text{on} } = \\frac{ \\text{[Ab]} \\text{[Ag]} }{ \\text{[C]} } = K_D\n\\end{gather*}\\]\n\\(K_D =\\) dissociation constant\nEach Ab has its own dissociation constant –&gt; varies by batch! why? Because it was made by a selection process in a mouse (or other animals) lymph nodes.\nAnti-CD4 –&gt; 4e-11\nAnti-EGFR –&gt; 8.5e-12\n\\(KD = \\frac{[Ab][Ag]}{[C]} = 4e-11 = \\frac1{big \\#}\\)",
+    "crumbs": [
+      "Lateral flow assay",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Antibodies</span>"
+    ]
+  },
+  {
+    "objectID": "2_lateral-flow-assay/antibody_binding.html#how-long-does-a-complex-last",
+    "href": "2_lateral-flow-assay/antibody_binding.html#how-long-does-a-complex-last",
+    "title": "6  Antibodies",
+    "section": "6.3 How long does a complex last?",
+    "text": "6.3 How long does a complex last?\nAssume: only dissociation (can’t rebind), \\(k_{on}=0\\).\nThis represents the fastest decline because no rebinding.\n\\[\\begin{align*}\n    \\frac{d\\text{[C]}}{dt} &= - k_\\text{off} \\text{[C]} \\\\\n    \\int_{C_0}^C \\frac{1}{\\text{[C]}} d\\text{[C]} &= \\int_0^t - k_\\text{off} dt \\\\\n    \\ln C &= \\ln C_0 - k_\\text{off} t \\\\\n    C &= C_0 e^{-k_\\text{off} t}\n\\end{align*}\\]\nHow long would it take for 1/2 of C to dissociate into Ab and Ag?\n\\[\\begin{align*}\n    \\frac12 &= e^{-k_\\text{off} t_{1/2}} \\\\\n    -k_\\text{off} t_{1/2} &= -\\ln 2 \\\\\n    t_{1/2} &= \\frac{\\ln 2}{k_\\text{off}}\n\\end{align*}\\]\nLet’s say you can measure \\(k_\\text{off}\\)… \\(4e-7 s^{-1}\\)\n$ $ hours for 1/2 of C to fall off",
+    "crumbs": [
+      "Lateral flow assay",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Antibodies</span>"
+    ]
+  },
+  {
+    "objectID": "2_lateral-flow-assay/antibody_binding.html#how-fast-does-it-form",
+    "href": "2_lateral-flow-assay/antibody_binding.html#how-fast-does-it-form",
+    "title": "6  Antibodies",
+    "section": "6.4 How fast does it form?",
+    "text": "6.4 How fast does it form?\nIn the very beginning of the experiment, kinetics is dominated by binding. So, let’s assume \\([C] \\approx 0\\).\n\\[\n    \\frac{d[C]}{dt} = k_\\text{on} \\text{[Ab]} \\text{[Ag]}\n\\]\nLet’s also assume we know the starting concentrations \\([Ag]_0\\), \\([Ab]_0\\). If we designed the experiment such that \\(\\text{[Ab]} \\gg \\text{[Ag]}\\), then antigen–antibody binding should have negligible effects on \\([Ab]\\). Then, at any time,\n\\[\\begin{align*}\n    \\text{[Ag]} = \\text{[Ag]}_0 - \\text{[C]}, \\\\\n    \\text{[Ab]} \\approx \\text{[Ab]}_0.\n\\end{align*}\\]\nThen, \\[\n    \\frac{d[C]}{dt} = k_\\text{on} \\text{[Ab]}_0 (\\text{[Ag]}_0 - \\text{[C]}),\n\\]\nso\n\\[\\begin{align*}\n    \\frac{1}{\\text{[Ag]}_0 - \\text{[C]}} \\frac{d[C]}{dt} = k_\\text{on} \\text{[Ab]}_0, \\\\\n    \\int_0^C \\frac{1}{\\text{[Ag]}_0 - \\text{[C]}} {d[C]} = \\int_0^t k_\\text{on} \\text{[Ab]}_0 {dt}, \\\\\n    \\ln (\\text{[Ag]}_0 - \\text{[C]}) - \\ln \\text{[Ag]}_0 = -k_\\text{on} \\text{[Ab]}_0 t \\\\\n    \\text{[C]} = \\text{[Ag]}_0 (1 - \\exp(-k_\\text{on} \\text{[Ab]}_0 t))\n\\end{align*}\\]",
+    "crumbs": [
+      "Lateral flow assay",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Antibodies</span>"
+    ]
+  },
+  {
+    "objectID": "3_heart/3_heart.html",
+    "href": "3_heart/3_heart.html",
+    "title": "Heart",
+    "section": "",
+    "text": "here",
+    "crumbs": [
+      "Heart"
+    ]
+  },
+  {
+    "objectID": "4_yeast/synthetic_bio.html",
+    "href": "4_yeast/synthetic_bio.html",
+    "title": "7  Synthetic biology",
+    "section": "",
+    "text": "7.1 Plasmids\nPlasmids are extrachromosomal DNA molecules within bacteria. They were discovered in the labs of J. Lederberg and W. Hayes in the early 1950s. This material encoded antibiotic resistance genes.",
+    "crumbs": [
+      "Yeast",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Synthetic biology</span>"
+    ]
+  },
+  {
+    "objectID": "4_yeast/synthetic_bio.html#polymerase-chain-reaction-pcr",
+    "href": "4_yeast/synthetic_bio.html#polymerase-chain-reaction-pcr",
+    "title": "7  Synthetic biology",
+    "section": "7.2 Polymerase chain reaction (PCR)",
+    "text": "7.2 Polymerase chain reaction (PCR)\nOne way of amplifying DNA is polymerase chain reaction (PCR). In PCR, we use a polymerase to manufacture several copies of a target sequence on a template DNA molecule.\n\nPCR consists of the following stages:\n\nDenaturation (95–98°C). Typically, this polymerase should withstand high temperatures. Why? Because we have to separate the DNA strands before the polymerase can attach to a template strand. We need high temperatures to break the hydrogen bonds holding the DNA strands together. Taq polymerase (isolated from Thermus aquaticus) was the first popular thermostable polymerase that people used for PCR.\nAnnealing (55–65°C). After the strands have separated, single-stranded DNA molecules known as primers anneal to the template strand. Forward and reverse primers are needed to define the endpoints of the fragment, and they are designed using, e.g., molecular biology software.\nExtension (68–72°C). The DNA polymerase can thereby extend the forward and reverse primers. This is carried out at the optimal temperature for DNA polymerase activity. The longer the desired fragment, the longer the extension time. DNA polymerases synthesize in a 5’ to 3’ direction.\n\nWhat reagents would you need to carry out PCR?\n\nA DNA template\nA DNA polymerase\nForward and reverse primers (which you design)\nMagnesium ions (Mg2+) (or any other divalent cation), which serve as cofactors for the DNA polymerase\nA suitable buffer",
+    "crumbs": [
+      "Yeast",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Synthetic biology</span>"
+    ]
+  },
+  {
+    "objectID": "4_yeast/synthetic_bio.html#gel-electrophoresis",
+    "href": "4_yeast/synthetic_bio.html#gel-electrophoresis",
+    "title": "7  Synthetic biology",
+    "section": "7.3 Gel electrophoresis",
+    "text": "7.3 Gel electrophoresis\nAfter doing PCR, we need to verify that the amplified sequence matches what we expect because sometimes, it just doesn’t. For example, maybe your designed primers anneal to another, undesired site, which would have amplified a smaller fragment instead.\nTo visualize the end products, we use gel electrophoresis, which is a method of separating DNA fragments by size. When “running a gel,” an electric field is applied, forcing negatively charged DNA molecules to migrate away from the negative electrode and toward the positive electrode.",
+    "crumbs": [
+      "Yeast",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Synthetic biology</span>"
+    ]
+  },
+  {
+    "objectID": "4_yeast/synthetic_bio.html#molecular-cloning",
+    "href": "4_yeast/synthetic_bio.html#molecular-cloning",
+    "title": "7  Synthetic biology",
+    "section": "7.4 Molecular cloning",
+    "text": "7.4 Molecular cloning\n\n7.4.1 Restriction enzymes\nRestriction enzymes (REs) are tools used by bacterial immune systems to defend themselves against foreign DNA. They cleave DNA at short, specific sequences called restriction sites.\nHow does the cell avoid cutting its own DNA? For each RE, there is a corresponding enzyme known as a methylase which methylates bacterial DNA at the restriction site. REs cannot cleave methylated DNA, so only foreign DNA is destroyed by this immune mechanism.\n\n\n7.4.2 Basic anatomy of a plasmid\nMultiple cloning site\n\n\n7.4.3 Cloning\nLet’s walk through a typical cloning process.",
+    "crumbs": [
+      "Yeast",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Synthetic biology</span>"
+    ]
+  },
+  {
+    "objectID": "4_yeast/synthetic_bio.html#optional-alternative-assembly-methods",
+    "href": "4_yeast/synthetic_bio.html#optional-alternative-assembly-methods",
+    "title": "7  Synthetic biology",
+    "section": "7.5 (Optional) Alternative assembly methods",
+    "text": "7.5 (Optional) Alternative assembly methods\n\n7.5.1 Gibson assembly\nGibson assembly\nA typical set of reagents used for Gibson assembly:\n\nT5 exonuclease: chews back from the 5’ end, allowing complementary DNA fragments to anneal\nPolymerase: fills in gaps that may have been caused by excessive chewing\nDNA ligase: secures the annealed fragments by covalently joining DNA backbone\n\n\n\n7.5.2 Golden Gate assembly",
+    "crumbs": [
+      "Yeast",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Synthetic biology</span>"
+    ]
+  },
+  {
+    "objectID": "4_yeast/synthetic_bio.html#optional-plasmid-preparation",
+    "href": "4_yeast/synthetic_bio.html#optional-plasmid-preparation",
+    "title": "7  Synthetic biology",
+    "section": "7.6 (Optional) Plasmid preparation",
+    "text": "7.6 (Optional) Plasmid preparation",
+    "crumbs": [
+      "Yeast",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Synthetic biology</span>"
+    ]
+  }
+]
