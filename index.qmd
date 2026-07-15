@@ -1,8 +1,0 @@
----
-title: "Index"
----
-
-
-Sources:
-
-* Terry Johnson, *Biological Transport Phenomena* https://www.terrydjohnson.com/teaching
