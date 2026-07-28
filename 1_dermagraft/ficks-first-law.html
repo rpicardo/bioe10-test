@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.9.37">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -33,7 +33,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../1_dermagraft/dermagraft-derivation.html" rel="next">
+<link href="../1_dermagraft/ficks-second-law.html" rel="next">
 <link href="../1_dermagraft/random_walk.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -41,7 +41,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-9e3e5b9121e68b3f077afb32f2c64d95.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
@@ -175,8 +175,14 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../1_dermagraft/ficks-second-law.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fick’s second law</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../1_dermagraft/dermagraft-derivation.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Dermagraft derivation</span></span></a>
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Diffusion through a Dermagraft</span></span></a>
   </div>
 </li>
       </ul>
@@ -192,8 +198,20 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../2_lateral-flow-assay/antibodies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Antibodies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../2_lateral-flow-assay/antibody_binding.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Antibodies</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Antibody binding</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../2_lateral-flow-assay/flow-cylinder.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fluid flow</span></span></a>
   </div>
 </li>
       </ul>
@@ -214,7 +232,24 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../4_yeast/synthetic_bio.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Synthetic biology</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Synthetic biology</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../5_statistics/5_statistics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Statistics</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../5_statistics/random-variables.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Random variables</span></span></a>
   </div>
 </li>
       </ul>
@@ -224,8 +259,14 @@ window.Quarto = {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#deriving-ficks-first-law" id="toc-deriving-ficks-first-law" class="nav-link active" data-scroll-target="#deriving-ficks-first-law"><span class="header-section-number">4.1</span> Deriving Fick’s first law</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -249,20 +290,57 @@ window.Quarto = {
 </header>
 
 
-<p>We’re interested in how O2 moves through water. We would like to derive an equation that describes the <em>concentration</em> of O2 as a function of <em>time</em> and <em>space</em>.</p>
-<p>What is <strong>concentration</strong>? <span class="math inline">\(\# O2/\text{volume}\)</span></p>
-<p>What are the units? <span class="math inline">\(\frac{mole, g}{m^3, mL}\)</span></p>
-<p>But, we are interested in the movement of a solute in space and time. We need the concept of FLUX.</p>
-<p>Imagine a 2D plane:</p>
-<p>Flux describes the amount (# of molecules) that pass through that plane per unit time.</p>
-<p>What are the units? <span class="math inline">\(\frac{moles}{m^2 \cdot s}\)</span></p>
+<p>We’re interested in how <span class="math inline">\(\text{O}_2\)</span> moves through water. We would like to derive an equation that describes the <em>concentration</em> of <span class="math inline">\(\text{O}_2\)</span> as a function of <em>time</em> and <em>space</em>.</p>
+<p><strong>Concentration</strong> is defined as the “amount of substance” per volume <span class="math inline">\(V\)</span>. The “amount of substance” could be the number of molecules <span class="math inline">\(n\)</span> (in moles) or the mass (in grams).</p>
+<p><span class="math display">\[C = \frac{n}{V} \equiv \frac{\text{mol or g}}{\text{m}^3 \text{ or mL}}\]</span></p>
+<p>To describe the concentration, we need to know the <em>movement</em> of a solute over space and time. We’ll introduce the concept of <em>flux</em> to describe this movement. <strong>Flux</strong> is defined as the number of molecules that pass through a 2D plane per unit time. We denote flux with the letter <span class="math inline">\(J\)</span> (but sometimes you’ll see <span class="math inline">\(N\)</span>).</p>
+<p><span class="math display">\[J = \frac{\text{\# molecules}}{\text{area} \cdot \text{time}} \equiv \frac{\text{mol}}{\text{m}^3 \cdot \text{s}}\]</span></p>
 <p>Before we derive the equation up front, let’s just tell you what Fick’s first law is.</p>
-<p><strong>Fick’s first law:</strong> <span class="math display">\[J = - D \frac{dC}{dx}\]</span> where <span class="math inline">\(J\)</span> = flux;<br>
-<span class="math inline">\(C(x,t)\)</span> = concentration profile;<br>
-<span class="math inline">\(D\)</span> = diffusion coefficient.</p>
-<p>What are the dimensions for <span class="math inline">\(D\)</span>?</p>
+<div id="imp-ficksfirst" class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Important&nbsp;4.1: Fick’s first law
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Suppose you have a substance that has a concentration profile in one dimension, <span class="math inline">\(C(x,t)\)</span>. Then, the (diffusive) flux is <span class="math display">\[
+J = - D \frac{dC}{dx},
+\]</span> where <span class="math inline">\(D\)</span> (in <span class="math inline">\(\text{m}^2/\text{s}\)</span>) is the substance’s diffusion coefficient.</p>
+</div>
+</div>
+<section id="deriving-ficks-first-law" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="deriving-ficks-first-law"><span class="header-section-number">4.1</span> Deriving Fick’s first law</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/ficks-first-law.svg" class="quarto-figure quarto-figure-center figure-img" height="200"></p>
+</figure>
+</div>
+<p>Consider a slab of cross-sectional area <span class="math inline">\(\Delta A\)</span> and width <span class="math inline">\(\Delta x\)</span>. What is the volume of this cube? It’s simply <span class="math inline">\(\Delta A \Delta x\)</span>, and the concentration is <span class="math display">\[
+C(x) = \frac{N(x)}{\Delta A\Delta x}.
+\]</span> Suppose at time <span class="math inline">\(t\)</span>, there are <span class="math inline">\(N(x)\)</span> particles at one side of the slab at <span class="math inline">\(x\)</span>, and <span class="math inline">\(N(x+\Delta x)\)</span> at the other side. Let’s assume that every molecule has an equal chance of either (1) staying on its own side, or (2) moving to the other side. Then, the net number of particles <em>crossing</em> this slab is</p>
+<p><span class="math display">\[
+J_x {\Delta A \Delta t} \approx \frac{N(x)}2 - \frac{N(x+\Delta x)}2.
+\]</span></p>
+<p>If we plug in the previous equation,</p>
+<p><span class="math display">\[\begin{align*}
+J_x \Delta A \Delta t &amp;\approx -\frac{1}{2} (C(x+\Delta x) - C(x)) \Delta A \Delta x \\
+J_x &amp;\approx -\frac{\Delta x}{2\Delta t} (C(x+\Delta x) - C(x)).
+\end{align*}\]</span></p>
+<p>Let’s try to reframe this so that we can use the definition of the derivative.</p>
+<p><span class="math display">\[\begin{align*}
+    J_x &amp;\approx -\frac{\Delta x^2}{2\Delta t} \frac{C(x+\Delta x) - C(x)}{\Delta x}.
+\end{align*}\]</span></p>
+<p>If we use the definition of the diffusion coefficient <span class="math inline">\(\Delta x^2/(2\Delta t)\)</span>, we have</p>
+<p><span class="math display">\[\begin{align*}
+    J_x \approx - D \frac{C(x+\Delta x) - C(x)}{\Delta x} \longrightarrow - D \frac{\partial C}{\partial x}.
+\end{align*}\]</span></p>
+<p>But… this doesn’t tell us how concentration changes with space and time. For this, we refer to the next page: Fick’s second law.</p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -672,8 +750,8 @@ window.Quarto = {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../1_dermagraft/dermagraft-derivation.html" class="pagination-link" aria-label="Dermagraft derivation">
-        <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Dermagraft derivation</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../1_dermagraft/ficks-second-law.html" class="pagination-link" aria-label="Fick's second law">
+        <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fick’s second law</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

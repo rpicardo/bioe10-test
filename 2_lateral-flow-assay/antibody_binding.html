@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.9.37">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>6&nbsp; Antibodies – Introduction to Biomedicine for Engineers</title>
+<title>8&nbsp; Antibody binding – Introduction to Biomedicine for Engineers</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -33,21 +33,18 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../3_heart/3_heart.html" rel="next">
-<link href="../2_lateral-flow-assay/2_lateral-flow-assay.html" rel="prev">
+<link href="../2_lateral-flow-assay/flow-cylinder.html" rel="next">
+<link href="../2_lateral-flow-assay/antibodies.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-9e3e5b9121e68b3f077afb32f2c64d95.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
-<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
-<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -118,7 +115,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../2_lateral-flow-assay/2_lateral-flow-assay.html">Lateral flow assay</a></li><li class="breadcrumb-item"><a href="../2_lateral-flow-assay/antibody_binding.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Antibodies</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../2_lateral-flow-assay/2_lateral-flow-assay.html">Lateral flow assay</a></li><li class="breadcrumb-item"><a href="../2_lateral-flow-assay/antibody_binding.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Antibody binding</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -178,8 +175,14 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../1_dermagraft/ficks-second-law.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fick’s second law</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../1_dermagraft/dermagraft-derivation.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Dermagraft derivation</span></span></a>
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Diffusion through a Dermagraft</span></span></a>
   </div>
 </li>
       </ul>
@@ -195,8 +198,20 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../2_lateral-flow-assay/antibodies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Antibodies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../2_lateral-flow-assay/antibody_binding.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Antibodies</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Antibody binding</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../2_lateral-flow-assay/flow-cylinder.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fluid flow</span></span></a>
   </div>
 </li>
       </ul>
@@ -217,7 +232,24 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../4_yeast/synthetic_bio.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Synthetic biology</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Synthetic biology</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../5_statistics/5_statistics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Statistics</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../5_statistics/random-variables.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Random variables</span></span></a>
   </div>
 </li>
       </ul>
@@ -232,22 +264,17 @@ window.Quarto = {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#immunoassays" id="toc-immunoassays" class="nav-link active" data-scroll-target="#immunoassays"><span class="header-section-number">6.1</span> Immunoassays</a>
-  <ul class="collapse">
-  <li><a href="#elisas" id="toc-elisas" class="nav-link" data-scroll-target="#elisas"><span class="header-section-number">6.1.1</span> ELISAs</a></li>
-  </ul></li>
-  <li><a href="#antibody-binding" id="toc-antibody-binding" class="nav-link" data-scroll-target="#antibody-binding"><span class="header-section-number">6.2</span> Antibody binding</a></li>
-  <li><a href="#how-long-does-a-complex-last" id="toc-how-long-does-a-complex-last" class="nav-link" data-scroll-target="#how-long-does-a-complex-last"><span class="header-section-number">6.3</span> How long does a complex last?</a></li>
-  <li><a href="#how-fast-does-it-form" id="toc-how-fast-does-it-form" class="nav-link" data-scroll-target="#how-fast-does-it-form"><span class="header-section-number">6.4</span> How fast does it form?</a></li>
+  <li><a href="#how-long-does-a-complex-last" id="toc-how-long-does-a-complex-last" class="nav-link active" data-scroll-target="#how-long-does-a-complex-last"><span class="header-section-number">8.1</span> How long does a complex last?</a></li>
+  <li><a href="#how-fast-does-it-form" id="toc-how-fast-does-it-form" class="nav-link" data-scroll-target="#how-fast-does-it-form"><span class="header-section-number">8.2</span> How fast does it form?</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../2_lateral-flow-assay/2_lateral-flow-assay.html">Lateral flow assay</a></li><li class="breadcrumb-item"><a href="../2_lateral-flow-assay/antibody_binding.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Antibodies</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../2_lateral-flow-assay/2_lateral-flow-assay.html">Lateral flow assay</a></li><li class="breadcrumb-item"><a href="../2_lateral-flow-assay/antibody_binding.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Antibody binding</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Antibodies</span></h1>
+<h1 class="title"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Antibody binding</span></h1>
 </div>
 
 
@@ -264,36 +291,24 @@ window.Quarto = {
 </header>
 
 
-<section id="immunoassays" class="level2" data-number="6.1">
-<h2 data-number="6.1" class="anchored" data-anchor-id="immunoassays"><span class="header-section-number">6.1</span> Immunoassays</h2>
-<p>Immunoassays take advantage of antibody-antigen binding.</p>
-<section id="elisas" class="level3" data-number="6.1.1">
-<h3 data-number="6.1.1" class="anchored" data-anchor-id="elisas"><span class="header-section-number">6.1.1</span> ELISAs</h3>
-<p>An <strong>enzyme-linked immunosorbent assay</strong> (<strong>ELISA</strong>) is a bioassay technique for detecting and quantifying antigen present in a sample.</p>
-<p>Antigen is immobilized on a surface and then conjugated with an antibody that is linked to an enzyme.</p>
-<p>Detection is achieved by measuring the enzyme activity through the reaction with a substrate, which yields a quantifiable product.</p>
-<p>The most critical element of the detection strategy is the specificity of antibody–antigen interaction.</p>
-<p><a href="../images/antibody_direct-elisa.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../images/antibody_direct-elisa.svg" class="img-fluid"></a></p>
-<p>In a <strong>direct ELISA</strong>,</p>
-<ul>
-<li>the specificity of the primary antibody is very important.</li>
-<li>PROS: minimum procedure, avoids cross-reactivity from the secondary antibody</li>
-<li>requires labeling of all primary antibodies - high cost; not every antibody is suitable for labeling</li>
-</ul>
-<p><strong>Indirect and sandwich assays</strong></p>
-<ul>
-<li>Flexibility – a wide variety of labeled secondary antibodies are available commercially</li>
-<li>Economical – fewer labeled antibodies are required</li>
-<li>Sensitivity – more than one labeled antibody can bind the primary antibody because each primary antibody contains several epitopes.</li>
-<li>Maximum immunoreactivity – no label interferes with the sites on the primary antibody</li>
-</ul>
-</section>
-</section>
-<section id="antibody-binding" class="level2" data-number="6.2">
-<h2 data-number="6.2" class="anchored" data-anchor-id="antibody-binding"><span class="header-section-number">6.2</span> Antibody binding</h2>
-<p>Antibody Ab + Antigen Ag = Complex C.</p>
-<p>This can be thought of as “on” and “off” (<span class="math inline">\(k_\text{on}\)</span>, <span class="math inline">\(k_\text{off}\)</span>). Sometimes people use “forward” and “reverse” (<span class="math inline">\(k_f, k_r\)</span>).</p>
-<p>What is the rate of formation of the Ab:Ag complex?</p>
+<p>Let’s look at</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/antibody-binding.svg" class="img-fluid quarto-figure quarto-figure-center figure-img"></p>
+</figure>
+</div>
+<p>Symbolically, if we abbreviate the antibody as <span class="math inline">\(\text{Ab}\)</span> and antigen as <span class="math inline">\(\text{Ag}\)</span>, and the antibody–antigen complex as <span class="math inline">\(\text{AbAg}\)</span> or <span class="math inline">\(\text{C}\)</span>, then</p>
+<p><span class="math display">\[
+\text{Ab} + \text{Ag} \rightleftharpoons \text{C}.
+\]</span></p>
+<p>The equilibrium arrow <span class="math inline">\(\rightleftharpoons\)</span> means that the reaction can occur in forward and reverse directions. Antibody and antigen can both bind and dissociate at the same time! Binding and dissociation occur at their own rates, which are symbolized by <strong>rate constants</strong> <span class="math inline">\(k\)</span>.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/antibody-binding_2.svg" class="img-fluid quarto-figure quarto-figure-center figure-img"></p>
+</figure>
+</div>
+<p>These rate constants can be thought of as “on” and “off” (<span class="math inline">\(k_\text{on}\)</span>, <span class="math inline">\(k_\text{off}\)</span>). Sometimes people use “forward” and “reverse” (<span class="math inline">\(k_\text{f}, k_\text{r}\)</span>).</p>
+<p>Based on binding and dissociation, what is the rate of <span class="math inline">\(\text{AbAg}\)</span> formation? We can describe such a rate using a differential equation:</p>
 <p><span class="math display">\[
 \frac{d\text{[C]}}{dt} = k_\text{on} \text{[Ab]} \text{[Ag]} - k_\text{off} \text{[C]}
 \]</span></p>
@@ -307,9 +322,8 @@ k_\text{on} \text{[Ab]} \text{[Ag]} = k_\text{off} \text{[C]} \\
 <p>Anti-CD4 –&gt; 4e-11</p>
 <p>Anti-EGFR –&gt; 8.5e-12</p>
 <p><span class="math inline">\(KD = \frac{[Ab][Ag]}{[C]} = 4e-11 = \frac1{big \#}\)</span></p>
-</section>
-<section id="how-long-does-a-complex-last" class="level2" data-number="6.3">
-<h2 data-number="6.3" class="anchored" data-anchor-id="how-long-does-a-complex-last"><span class="header-section-number">6.3</span> How long does a complex last?</h2>
+<section id="how-long-does-a-complex-last" class="level2" data-number="8.1">
+<h2 data-number="8.1" class="anchored" data-anchor-id="how-long-does-a-complex-last"><span class="header-section-number">8.1</span> How long does a complex last?</h2>
 <p>Assume: <em>only</em> dissociation (can’t rebind), <span class="math inline">\(k_{on}=0\)</span>.<br>
 This represents the fastest decline because no rebinding.</p>
 <p><span class="math display">\[\begin{align*}
@@ -327,8 +341,8 @@ This represents the fastest decline because no rebinding.</p>
 <p>Let’s say you can measure <span class="math inline">\(k_\text{off}\)</span>… <span class="math inline">\(4e-7 s^{-1}\)</span></p>
 <p>$ $ hours for 1/2 of C to fall off</p>
 </section>
-<section id="how-fast-does-it-form" class="level2" data-number="6.4">
-<h2 data-number="6.4" class="anchored" data-anchor-id="how-fast-does-it-form"><span class="header-section-number">6.4</span> How fast does it form?</h2>
+<section id="how-fast-does-it-form" class="level2" data-number="8.2">
+<h2 data-number="8.2" class="anchored" data-anchor-id="how-fast-does-it-form"><span class="header-section-number">8.2</span> How fast does it form?</h2>
 <p>In the very beginning of the experiment, kinetics is dominated by binding. So, let’s assume <span class="math inline">\([C] \approx 0\)</span>.</p>
 <p><span class="math display">\[
     \frac{d[C]}{dt} = k_\text{on} \text{[Ab]} \text{[Ag]}
@@ -755,49 +769,17 @@ This represents the fastest decline because no rebinding.</p>
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../2_lateral-flow-assay/2_lateral-flow-assay.html" class="pagination-link" aria-label="Lateral flow assay">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Lateral flow assay</span>
+      <a href="../2_lateral-flow-assay/antibodies.html" class="pagination-link" aria-label="Antibodies">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Antibodies</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../3_heart/3_heart.html" class="pagination-link" aria-label="Heart">
-        <span class="nav-page-text">Heart</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../2_lateral-flow-assay/flow-cylinder.html" class="pagination-link" aria-label="Fluid flow">
+        <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fluid flow</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
 </div> <!-- /content -->
-<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
-(function() {
-  let previousOnload = window.onload;
-  window.onload = () => {
-    if (previousOnload) {
-      previousOnload();
-    }
-    lightboxQuarto.on('slide_before_load', (data) => {
-      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
-      const href = trigger.getAttribute('href');
-      if (href !== null) {
-        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
-        if (imgEl !== null) {
-          const srcAttr = imgEl.getAttribute("src");
-          if (srcAttr && srcAttr.startsWith("data:")) {
-            slideConfig.href = srcAttr;
-          }
-        }
-      } 
-    });
-  
-    lightboxQuarto.on('slide_after_load', (data) => {
-      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
-      if (window.Quarto?.typesetMath) {
-        window.Quarto.typesetMath(slideNode);
-      }
-    });
-  
-  };
-  
-})();
-          </script>
 
 
 

@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.9.37">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>7&nbsp; Synthetic biology – Introduction to Biomedicine for Engineers</title>
+<title>10&nbsp; Synthetic biology – Introduction to Biomedicine for Engineers</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -33,6 +33,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
+<link href="../5_statistics/5_statistics.html" rel="next">
 <link href="../4_yeast/4_yeast.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -40,7 +41,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-9e3e5b9121e68b3f077afb32f2c64d95.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
@@ -85,7 +86,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../4_yeast/4_yeast.html">Yeast</a></li><li class="breadcrumb-item"><a href="../4_yeast/synthetic_bio.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Synthetic biology</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../4_yeast/4_yeast.html">Yeast</a></li><li class="breadcrumb-item"><a href="../4_yeast/synthetic_bio.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Synthetic biology</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -145,8 +146,14 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../1_dermagraft/ficks-second-law.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fick’s second law</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../1_dermagraft/dermagraft-derivation.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Dermagraft derivation</span></span></a>
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Diffusion through a Dermagraft</span></span></a>
   </div>
 </li>
       </ul>
@@ -162,8 +169,20 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../2_lateral-flow-assay/antibodies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Antibodies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../2_lateral-flow-assay/antibody_binding.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Antibodies</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Antibody binding</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../2_lateral-flow-assay/flow-cylinder.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fluid flow</span></span></a>
   </div>
 </li>
       </ul>
@@ -184,7 +203,24 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../4_yeast/synthetic_bio.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Synthetic biology</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Synthetic biology</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../5_statistics/5_statistics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Statistics</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../5_statistics/random-variables.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Random variables</span></span></a>
   </div>
 </li>
       </ul>
@@ -199,30 +235,30 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#plasmids" id="toc-plasmids" class="nav-link active" data-scroll-target="#plasmids"><span class="header-section-number">7.1</span> Plasmids</a></li>
-  <li><a href="#polymerase-chain-reaction-pcr" id="toc-polymerase-chain-reaction-pcr" class="nav-link" data-scroll-target="#polymerase-chain-reaction-pcr"><span class="header-section-number">7.2</span> Polymerase chain reaction (PCR)</a></li>
-  <li><a href="#gel-electrophoresis" id="toc-gel-electrophoresis" class="nav-link" data-scroll-target="#gel-electrophoresis"><span class="header-section-number">7.3</span> Gel electrophoresis</a></li>
-  <li><a href="#molecular-cloning" id="toc-molecular-cloning" class="nav-link" data-scroll-target="#molecular-cloning"><span class="header-section-number">7.4</span> Molecular cloning</a>
+  <li><a href="#plasmids" id="toc-plasmids" class="nav-link active" data-scroll-target="#plasmids"><span class="header-section-number">10.1</span> Plasmids</a></li>
+  <li><a href="#polymerase-chain-reaction-pcr" id="toc-polymerase-chain-reaction-pcr" class="nav-link" data-scroll-target="#polymerase-chain-reaction-pcr"><span class="header-section-number">10.2</span> Polymerase chain reaction (PCR)</a></li>
+  <li><a href="#gel-electrophoresis" id="toc-gel-electrophoresis" class="nav-link" data-scroll-target="#gel-electrophoresis"><span class="header-section-number">10.3</span> Gel electrophoresis</a></li>
+  <li><a href="#molecular-cloning" id="toc-molecular-cloning" class="nav-link" data-scroll-target="#molecular-cloning"><span class="header-section-number">10.4</span> Molecular cloning</a>
   <ul class="collapse">
-  <li><a href="#restriction-enzymes" id="toc-restriction-enzymes" class="nav-link" data-scroll-target="#restriction-enzymes"><span class="header-section-number">7.4.1</span> Restriction enzymes</a></li>
-  <li><a href="#basic-anatomy-of-a-plasmid" id="toc-basic-anatomy-of-a-plasmid" class="nav-link" data-scroll-target="#basic-anatomy-of-a-plasmid"><span class="header-section-number">7.4.2</span> Basic anatomy of a plasmid</a></li>
-  <li><a href="#cloning" id="toc-cloning" class="nav-link" data-scroll-target="#cloning"><span class="header-section-number">7.4.3</span> Cloning</a></li>
+  <li><a href="#restriction-enzymes" id="toc-restriction-enzymes" class="nav-link" data-scroll-target="#restriction-enzymes"><span class="header-section-number">10.4.1</span> Restriction enzymes</a></li>
+  <li><a href="#basic-anatomy-of-a-plasmid" id="toc-basic-anatomy-of-a-plasmid" class="nav-link" data-scroll-target="#basic-anatomy-of-a-plasmid"><span class="header-section-number">10.4.2</span> Basic anatomy of a plasmid</a></li>
+  <li><a href="#cloning" id="toc-cloning" class="nav-link" data-scroll-target="#cloning"><span class="header-section-number">10.4.3</span> Cloning</a></li>
   </ul></li>
-  <li><a href="#optional-alternative-assembly-methods" id="toc-optional-alternative-assembly-methods" class="nav-link" data-scroll-target="#optional-alternative-assembly-methods"><span class="header-section-number">7.5</span> (Optional) Alternative assembly methods</a>
+  <li><a href="#optional-alternative-assembly-methods" id="toc-optional-alternative-assembly-methods" class="nav-link" data-scroll-target="#optional-alternative-assembly-methods"><span class="header-section-number">10.5</span> (Optional) Alternative assembly methods</a>
   <ul class="collapse">
-  <li><a href="#gibson-assembly" id="toc-gibson-assembly" class="nav-link" data-scroll-target="#gibson-assembly"><span class="header-section-number">7.5.1</span> Gibson assembly</a></li>
-  <li><a href="#golden-gate-assembly" id="toc-golden-gate-assembly" class="nav-link" data-scroll-target="#golden-gate-assembly"><span class="header-section-number">7.5.2</span> Golden Gate assembly</a></li>
+  <li><a href="#gibson-assembly" id="toc-gibson-assembly" class="nav-link" data-scroll-target="#gibson-assembly"><span class="header-section-number">10.5.1</span> Gibson assembly</a></li>
+  <li><a href="#golden-gate-assembly" id="toc-golden-gate-assembly" class="nav-link" data-scroll-target="#golden-gate-assembly"><span class="header-section-number">10.5.2</span> Golden Gate assembly</a></li>
   </ul></li>
-  <li><a href="#optional-plasmid-preparation" id="toc-optional-plasmid-preparation" class="nav-link" data-scroll-target="#optional-plasmid-preparation"><span class="header-section-number">7.6</span> (Optional) Plasmid preparation</a></li>
+  <li><a href="#optional-plasmid-preparation" id="toc-optional-plasmid-preparation" class="nav-link" data-scroll-target="#optional-plasmid-preparation"><span class="header-section-number">10.6</span> (Optional) Plasmid preparation</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../4_yeast/4_yeast.html">Yeast</a></li><li class="breadcrumb-item"><a href="../4_yeast/synthetic_bio.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Synthetic biology</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../4_yeast/4_yeast.html">Yeast</a></li><li class="breadcrumb-item"><a href="../4_yeast/synthetic_bio.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Synthetic biology</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Synthetic biology</span></h1>
+<h1 class="title"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Synthetic biology</span></h1>
 </div>
 
 
@@ -239,12 +275,12 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="plasmids" class="level2" data-number="7.1">
-<h2 data-number="7.1" class="anchored" data-anchor-id="plasmids"><span class="header-section-number">7.1</span> Plasmids</h2>
+<section id="plasmids" class="level2" data-number="10.1">
+<h2 data-number="10.1" class="anchored" data-anchor-id="plasmids"><span class="header-section-number">10.1</span> Plasmids</h2>
 <p><strong>Plasmids</strong> are extrachromosomal DNA molecules within bacteria. They were discovered in the labs of J. Lederberg and W. Hayes in the early 1950s. This material encoded antibiotic resistance genes.</p>
 </section>
-<section id="polymerase-chain-reaction-pcr" class="level2" data-number="7.2">
-<h2 data-number="7.2" class="anchored" data-anchor-id="polymerase-chain-reaction-pcr"><span class="header-section-number">7.2</span> Polymerase chain reaction (PCR)</h2>
+<section id="polymerase-chain-reaction-pcr" class="level2" data-number="10.2">
+<h2 data-number="10.2" class="anchored" data-anchor-id="polymerase-chain-reaction-pcr"><span class="header-section-number">10.2</span> Polymerase chain reaction (PCR)</h2>
 <p>One way of amplifying DNA is <strong>polymerase chain reaction</strong> (<strong>PCR</strong>). In PCR, we use a polymerase to manufacture several copies of a target sequence on a template DNA molecule.</p>
 <p><img src="../images/pcr_embedded.svg" class="img-fluid"></p>
 <p>PCR consists of the following stages:</p>
@@ -262,31 +298,31 @@ ul.task-list li input[type="checkbox"] {
 <li>A suitable <em>buffer</em></li>
 </ol>
 </section>
-<section id="gel-electrophoresis" class="level2" data-number="7.3">
-<h2 data-number="7.3" class="anchored" data-anchor-id="gel-electrophoresis"><span class="header-section-number">7.3</span> Gel electrophoresis</h2>
+<section id="gel-electrophoresis" class="level2" data-number="10.3">
+<h2 data-number="10.3" class="anchored" data-anchor-id="gel-electrophoresis"><span class="header-section-number">10.3</span> Gel electrophoresis</h2>
 <p>After doing PCR, we need to verify that the amplified sequence matches what we expect because sometimes, it just doesn’t. For example, maybe your designed primers anneal to another, undesired site, which would have amplified a <em>smaller</em> fragment instead.</p>
 <p>To visualize the end products, we use <strong>gel electrophoresis</strong>, which is a method of separating DNA fragments by size. When “running a gel,” an electric field is applied, forcing negatively charged DNA molecules to migrate away from the negative electrode and toward the positive electrode.</p>
 </section>
-<section id="molecular-cloning" class="level2" data-number="7.4">
-<h2 data-number="7.4" class="anchored" data-anchor-id="molecular-cloning"><span class="header-section-number">7.4</span> Molecular cloning</h2>
-<section id="restriction-enzymes" class="level3" data-number="7.4.1">
-<h3 data-number="7.4.1" class="anchored" data-anchor-id="restriction-enzymes"><span class="header-section-number">7.4.1</span> Restriction enzymes</h3>
+<section id="molecular-cloning" class="level2" data-number="10.4">
+<h2 data-number="10.4" class="anchored" data-anchor-id="molecular-cloning"><span class="header-section-number">10.4</span> Molecular cloning</h2>
+<section id="restriction-enzymes" class="level3" data-number="10.4.1">
+<h3 data-number="10.4.1" class="anchored" data-anchor-id="restriction-enzymes"><span class="header-section-number">10.4.1</span> Restriction enzymes</h3>
 <p><strong>Restriction enzymes</strong> (<strong>REs</strong>) are tools used by bacterial immune systems to defend themselves against foreign DNA. They cleave DNA at short, specific sequences called <strong>restriction sites</strong>.</p>
 <p>How does the cell avoid cutting its own DNA? For each RE, there is a corresponding enzyme known as a <strong>methylase</strong> which methylates bacterial DNA at the restriction site. REs cannot cleave methylated DNA, so only foreign DNA is destroyed by this immune mechanism.</p>
 </section>
-<section id="basic-anatomy-of-a-plasmid" class="level3" data-number="7.4.2">
-<h3 data-number="7.4.2" class="anchored" data-anchor-id="basic-anatomy-of-a-plasmid"><span class="header-section-number">7.4.2</span> Basic anatomy of a plasmid</h3>
+<section id="basic-anatomy-of-a-plasmid" class="level3" data-number="10.4.2">
+<h3 data-number="10.4.2" class="anchored" data-anchor-id="basic-anatomy-of-a-plasmid"><span class="header-section-number">10.4.2</span> Basic anatomy of a plasmid</h3>
 <p><strong>Multiple cloning site</strong></p>
 </section>
-<section id="cloning" class="level3" data-number="7.4.3">
-<h3 data-number="7.4.3" class="anchored" data-anchor-id="cloning"><span class="header-section-number">7.4.3</span> Cloning</h3>
+<section id="cloning" class="level3" data-number="10.4.3">
+<h3 data-number="10.4.3" class="anchored" data-anchor-id="cloning"><span class="header-section-number">10.4.3</span> Cloning</h3>
 <p>Let’s walk through a typical cloning process.</p>
 </section>
 </section>
-<section id="optional-alternative-assembly-methods" class="level2" data-number="7.5">
-<h2 data-number="7.5" class="anchored" data-anchor-id="optional-alternative-assembly-methods"><span class="header-section-number">7.5</span> (Optional) Alternative assembly methods</h2>
-<section id="gibson-assembly" class="level3" data-number="7.5.1">
-<h3 data-number="7.5.1" class="anchored" data-anchor-id="gibson-assembly"><span class="header-section-number">7.5.1</span> Gibson assembly</h3>
+<section id="optional-alternative-assembly-methods" class="level2" data-number="10.5">
+<h2 data-number="10.5" class="anchored" data-anchor-id="optional-alternative-assembly-methods"><span class="header-section-number">10.5</span> (Optional) Alternative assembly methods</h2>
+<section id="gibson-assembly" class="level3" data-number="10.5.1">
+<h3 data-number="10.5.1" class="anchored" data-anchor-id="gibson-assembly"><span class="header-section-number">10.5.1</span> Gibson assembly</h3>
 <p><strong>Gibson assembly</strong></p>
 <p>A typical set of reagents used for Gibson assembly:</p>
 <ul>
@@ -295,12 +331,12 @@ ul.task-list li input[type="checkbox"] {
 <li>DNA ligase: secures the annealed fragments by covalently joining DNA backbone</li>
 </ul>
 </section>
-<section id="golden-gate-assembly" class="level3" data-number="7.5.2">
-<h3 data-number="7.5.2" class="anchored" data-anchor-id="golden-gate-assembly"><span class="header-section-number">7.5.2</span> Golden Gate assembly</h3>
+<section id="golden-gate-assembly" class="level3" data-number="10.5.2">
+<h3 data-number="10.5.2" class="anchored" data-anchor-id="golden-gate-assembly"><span class="header-section-number">10.5.2</span> Golden Gate assembly</h3>
 </section>
 </section>
-<section id="optional-plasmid-preparation" class="level2" data-number="7.6">
-<h2 data-number="7.6" class="anchored" data-anchor-id="optional-plasmid-preparation"><span class="header-section-number">7.6</span> (Optional) Plasmid preparation</h2>
+<section id="optional-plasmid-preparation" class="level2" data-number="10.6">
+<h2 data-number="10.6" class="anchored" data-anchor-id="optional-plasmid-preparation"><span class="header-section-number">10.6</span> (Optional) Plasmid preparation</h2>
 
 
 </section>
@@ -713,6 +749,9 @@ ul.task-list li input[type="checkbox"] {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
+      <a href="../5_statistics/5_statistics.html" class="pagination-link" aria-label="Statistics">
+        <span class="nav-page-text">Statistics</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
   </div>
 </nav>
 </div> <!-- /content -->
