@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.9.37">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>5&nbsp; Dermagraft derivation – Introduction to Biomedicine for Engineers</title>
+<title>6&nbsp; Diffusion through a Dermagraft – Introduction to Biomedicine for Engineers</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -23,6 +23,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -34,14 +69,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
 <link href="../2_lateral-flow-assay/2_lateral-flow-assay.html" rel="next">
-<link href="../1_dermagraft/ficks-first-law.html" rel="prev">
+<link href="../1_dermagraft/ficks-second-law.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-9e3e5b9121e68b3f077afb32f2c64d95.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
@@ -115,7 +150,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../1_dermagraft/1_dermagraft.html">Dermagraft</a></li><li class="breadcrumb-item"><a href="../1_dermagraft/dermagraft-derivation.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Dermagraft derivation</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../1_dermagraft/1_dermagraft.html">Dermagraft</a></li><li class="breadcrumb-item"><a href="../1_dermagraft/dermagraft-derivation.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Diffusion through a Dermagraft</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -175,8 +210,14 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../1_dermagraft/ficks-second-law.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fick’s second law</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../1_dermagraft/dermagraft-derivation.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Dermagraft derivation</span></span></a>
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Diffusion through a Dermagraft</span></span></a>
   </div>
 </li>
       </ul>
@@ -192,8 +233,20 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../2_lateral-flow-assay/antibodies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Antibodies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../2_lateral-flow-assay/antibody_binding.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Antibodies</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Antibody binding</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../2_lateral-flow-assay/flow-cylinder.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fluid flow</span></span></a>
   </div>
 </li>
       </ul>
@@ -214,7 +267,24 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../4_yeast/synthetic_bio.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Synthetic biology</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Synthetic biology</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../5_statistics/5_statistics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Statistics</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../5_statistics/random-variables.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Random variables</span></span></a>
   </div>
 </li>
       </ul>
@@ -229,23 +299,22 @@ window.Quarto = {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#consider-the-problem-of-growing-an-artificial-layer-of-skin-in-a-dish-dermagraft" id="toc-consider-the-problem-of-growing-an-artificial-layer-of-skin-in-a-dish-dermagraft" class="nav-link active" data-scroll-target="#consider-the-problem-of-growing-an-artificial-layer-of-skin-in-a-dish-dermagraft"><span class="header-section-number">5.1</span> Consider the problem of growing an artificial layer of skin in a dish (Dermagraft)</a>
+  <li><a href="#solving-ficks-second-law" id="toc-solving-ficks-second-law" class="nav-link active" data-scroll-target="#solving-ficks-second-law"><span class="header-section-number">6.1</span> Solving Fick’s second law</a></li>
+  <li><a href="#applying-boundary-conditions" id="toc-applying-boundary-conditions" class="nav-link" data-scroll-target="#applying-boundary-conditions"><span class="header-section-number">6.2</span> Applying boundary conditions</a></li>
+  <li><a href="#rewriting-the-solution" id="toc-rewriting-the-solution" class="nav-link" data-scroll-target="#rewriting-the-solution"><span class="header-section-number">6.3</span> Rewriting the solution</a>
   <ul class="collapse">
-  <li><a href="#derivation-of-the-dimensionless-equation-for-the-1d-reaction-diffusion-system" id="toc-derivation-of-the-dimensionless-equation-for-the-1d-reaction-diffusion-system" class="nav-link" data-scroll-target="#derivation-of-the-dimensionless-equation-for-the-1d-reaction-diffusion-system"><span class="header-section-number">5.1.1</span> Derivation of the Dimensionless Equation for the 1D Reaction-Diffusion System</a></li>
-  <li><a href="#step-1-solve-the-steady-state-equation-no-time-dependence" id="toc-step-1-solve-the-steady-state-equation-no-time-dependence" class="nav-link" data-scroll-target="#step-1-solve-the-steady-state-equation-no-time-dependence"><span class="header-section-number">5.1.2</span> Step 1: Solve the Steady-State Equation (no time dependence)</a></li>
-  <li><a href="#step-2-apply-boundary-conditions" id="toc-step-2-apply-boundary-conditions" class="nav-link" data-scroll-target="#step-2-apply-boundary-conditions"><span class="header-section-number">5.1.3</span> Step 2: Apply Boundary Conditions</a></li>
-  <li><a href="#step-3-non-dimensionalization" id="toc-step-3-non-dimensionalization" class="nav-link" data-scroll-target="#step-3-non-dimensionalization"><span class="header-section-number">5.1.4</span> Step 3: Non-Dimensionalization</a></li>
-  <li><a href="#step-4-define-dimensionless-parameter" id="toc-step-4-define-dimensionless-parameter" class="nav-link" data-scroll-target="#step-4-define-dimensionless-parameter"><span class="header-section-number">5.1.5</span> Step 4: Define Dimensionless Parameter</a></li>
+  <li><a href="#plotting" id="toc-plotting" class="nav-link" data-scroll-target="#plotting"><span class="header-section-number">6.3.1</span> Plotting</a></li>
   </ul></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">6.4</span> Exercises</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../1_dermagraft/1_dermagraft.html">Dermagraft</a></li><li class="breadcrumb-item"><a href="../1_dermagraft/dermagraft-derivation.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Dermagraft derivation</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../1_dermagraft/1_dermagraft.html">Dermagraft</a></li><li class="breadcrumb-item"><a href="../1_dermagraft/dermagraft-derivation.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Diffusion through a Dermagraft</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Dermagraft derivation</span></h1>
+<h1 class="title"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Diffusion through a Dermagraft</span></h1>
 </div>
 
 
@@ -262,91 +331,103 @@ window.Quarto = {
 </header>
 
 
-<section id="consider-the-problem-of-growing-an-artificial-layer-of-skin-in-a-dish-dermagraft" class="level2" data-number="5.1">
-<h2 data-number="5.1" class="anchored" data-anchor-id="consider-the-problem-of-growing-an-artificial-layer-of-skin-in-a-dish-dermagraft"><span class="header-section-number">5.1</span> Consider the problem of growing an artificial layer of skin in a dish (Dermagraft)</h2>
-<section id="derivation-of-the-dimensionless-equation-for-the-1d-reaction-diffusion-system" class="level3" data-number="5.1.1">
-<h3 data-number="5.1.1" class="anchored" data-anchor-id="derivation-of-the-dimensionless-equation-for-the-1d-reaction-diffusion-system"><span class="header-section-number">5.1.1</span> Derivation of the Dimensionless Equation for the 1D Reaction-Diffusion System</h3>
-<p>Consider the steady-state 1D reaction-diffusion equation with a constant reaction rate R :</p>
+<p>Let’s look at Dermagraft as a toy model. We want to answer the following: how does the concentration of oxygen change from the (oxygen-rich) growth medium to the bottom of the petri dish?</p>
+<p><img src="../images/dermagraft.svg" class="img-fluid"></p>
+<section id="solving-ficks-second-law" class="level2" data-number="6.1">
+<h2 data-number="6.1" class="anchored" data-anchor-id="solving-ficks-second-law"><span class="header-section-number">6.1</span> Solving Fick’s second law</h2>
+<p>In reality, the concentration of oxygen, as a function of time and space, is not simple. Maybe the cells you seeded are more dense in one area of the graft than others, so the concentration of oxygen really does depend on where you measure it. Maybe there are small pores within the scaffold, which would let in more oxygen than cells would. But, as an engineer, we will try our hardest to model the device and hope it works well enough for our purposes, since that’s the best we can do.</p>
+<p>To simplify our math enough, we will make the following assumptions:</p>
+<ol type="1">
+<li>The concentration <span class="math inline">\(C\)</span> only depends on <span class="math inline">\(x\)</span>; that is, <span class="math inline">\(C = f(x)\)</span>.</li>
+<li>The concentration is steady-state; that is, <span class="math inline">\(C \neq f(t)\)</span>.</li>
+<li>The oxygen is well-mixed inside the growth medium, having constant concentration <span class="math inline">\(C_0\)</span>.</li>
+</ol>
+<p>Let’s start with Fick’s second law, which says</p>
 <p><span class="math display">\[
-D \frac{d^2 C(x)}{dx^2} = R
+\frac{\partial C}{\partial t} = D \frac{\partial^2 C}{\partial x^2} + R.
 \]</span></p>
-<p>where: - C(x) is the concentration of the substance at position x , - D is the diffusion coefficient, - R is the constant reaction rate.</p>
+<p>We define <span class="math inline">\(R\)</span> to be the <em>rate of <span class="math inline">\(\text{O}_2\)</span> generation</em>. But we are consuming oxygen, so <span class="math inline">\(R &lt; 0\)</span>.</p>
+<p>From our steady-state assumption, <span class="math inline">\(\partial C/\partial t = 0\)</span>! Additionally, since <span class="math inline">\(C\)</span> fully depends on <span class="math inline">\(x\)</span>, we can replace all partials (<span class="math inline">\(\partial\)</span>) with normal <span class="math inline">\(d\)</span>’s. After plugging this in and rearranging a bit,</p>
+<p><span class="math display">\[
+\frac{d^2 C}{dx^2} = -\frac{R}{D}.
+\]</span></p>
+<p>Now, let’s solve this! To get <span class="math inline">\(dC/dx\)</span> from <span class="math inline">\(d^2 C/dx^2\)</span>, we integrate both sides. <span class="math display">\[
+\frac{dC}{dx} = \int \frac{d^2 C}{dx^2} dx = \int -\frac{R}{D} dx = - \frac{R}{D} x + A.
+\]</span> Don’t forget your constant of integration <span class="math inline">\(A\)</span>! (I didn’t use <span class="math inline">\(C\)</span>, since this was already taken to mean “concentration.”) Then, to get <span class="math inline">\(C\)</span> from <span class="math inline">\({dC}{dx}\)</span>, we integrate both sides again: <span class="math display">\[
+C(x) = \int \frac{dC}{dx} dx = \int \left( - \frac{R}{D} x + A \right) dx = - \frac{R}{2D} x^2 + Ax + B,
+\]</span> where <span class="math inline">\(B\)</span> is another constant of integration.</p>
 </section>
-<section id="step-1-solve-the-steady-state-equation-no-time-dependence" class="level3" data-number="5.1.2">
-<h3 data-number="5.1.2" class="anchored" data-anchor-id="step-1-solve-the-steady-state-equation-no-time-dependence"><span class="header-section-number">5.1.2</span> Step 1: Solve the Steady-State Equation (no time dependence)</h3>
-<p>We begin by solving the steady-state equation. The equation can be rewritten as:</p>
+<section id="applying-boundary-conditions" class="level2" data-number="6.2">
+<h2 data-number="6.2" class="anchored" data-anchor-id="applying-boundary-conditions"><span class="header-section-number">6.2</span> Applying boundary conditions</h2>
+<p>The only thing left to do is to solve for the missing constants <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span>. You should notice two things. First, diffusion cannot happen through the bottom of the petri dish. Second, we assumed that oxygen concentration is held constant at <span class="math inline">\(C_0\)</span>. So,</p>
+<ol type="1">
+<li><span class="math inline">\(dC/dx(0) = 0\)</span></li>
+<li><span class="math inline">\(C(L)=C_0\)</span></li>
+</ol>
+<p>We can plug the first boundary condition to the equation we already obtained for <span class="math inline">\(dC/dx\)</span>!</p>
 <p><span class="math display">\[
-\frac{d^2 C(x)}{dx^2} = \frac{R}{D}
+0 = \frac{dC}{dx}(0) = - \frac{R}{D} \cdot 0 + A.
 \]</span></p>
-<p>This is a second-order ordinary differential equation (ODE). Integrating with respect to x , we obtain:</p>
+<p>So, <span class="math inline">\(A = 0\)</span>. Then, we plug in the second boundary condition to <span class="math inline">\(C\)</span>:</p>
 <p><span class="math display">\[
-\frac{dC(x)}{dx} = \frac{R}{D}x + C_1
+C(L) = - \frac{R}{2D}L^2 + B = C_0.
 \]</span></p>
-<p>where <span class="math inline">\(C_1\)</span> is an integration constant. Integrating again with respect to x , we get:</p>
+<p>Solving for <span class="math inline">\(B\)</span> gives us</p>
 <p><span class="math display">\[
-C(x) = \frac{R}{2D}x^2 + C_1x + C_2
+B = C_0 + \frac{R}{2D}L^2.
 \]</span></p>
-<p>where <span class="math inline">\(C_2\)</span> is another integration constant.</p>
-</section>
-<section id="step-2-apply-boundary-conditions" class="level3" data-number="5.1.3">
-<h3 data-number="5.1.3" class="anchored" data-anchor-id="step-2-apply-boundary-conditions"><span class="header-section-number">5.1.3</span> Step 2: Apply Boundary Conditions</h3>
-<p>To determine the constants <span class="math inline">\(C_1\)</span> and <span class="math inline">\(C_2\)</span> , we apply the boundary conditions: 1. <span class="math inline">\(\frac{dC}{dx}(0) = 0\)</span> (no flux at x = 0 ), 2. <span class="math inline">\(C(L) = C_0\)</span> (concentration at x = L is C_0 ).</p>
-<section id="applying-fracdcdx0-0" class="level4" data-number="5.1.3.1">
-<h4 data-number="5.1.3.1" class="anchored" data-anchor-id="applying-fracdcdx0-0"><span class="header-section-number">5.1.3.1</span> Applying <span class="math inline">\(\frac{dC}{dx}(0) = 0\)</span> :</h4>
+<p>Writing out the full concentration,</p>
 <p><span class="math display">\[
-\frac{dC}{dx} = \frac{R}{D}x + C_1
-\]</span></p>
-<p>At x = 0 :</p>
-<p><span class="math display">\[
-\frac{R}{D} \cdot 0 + C_1 = 0 \quad \Rightarrow \quad C_1 = 0
-\]</span></p>
-<p>So the solution simplifies to:</p>
-<p><span class="math display">\[
-C(x) = \frac{R}{2D}x^2 + C_2
-\]</span></p>
-</section>
-<section id="applying-cl-c_0" class="level4" data-number="5.1.3.2">
-<h4 data-number="5.1.3.2" class="anchored" data-anchor-id="applying-cl-c_0"><span class="header-section-number">5.1.3.2</span> Applying <span class="math inline">\(C(L) = C_0\)</span> :</h4>
-<p>At x = L :</p>
-<p><span class="math display">\[
-C_0 = \frac{R}{2D}L^2 + C_2
-\]</span></p>
-<p>Solving for C_2 :</p>
-<p><span class="math display">\[
-C_2 = C_0 - \frac{R}{2D}L^2
-\]</span></p>
-<p>Thus, the steady-state solution is:</p>
-<p><span class="math display">\[
-C(x) = \frac{R}{2D}x^2 + C_0 - \frac{R}{2D}L^2
+C(x) = \frac{R}{2D} (L^2 - x^2) + C_0.
 \]</span></p>
 </section>
+<section id="rewriting-the-solution" class="level2" data-number="6.3">
+<h2 data-number="6.3" class="anchored" data-anchor-id="rewriting-the-solution"><span class="header-section-number">6.3</span> Rewriting the solution</h2>
+<p>The concentration profile here is completely correct. But, we can express this in a form that informs more about the behavior we want to see. Let’s define <span class="math display">\[
+\eta = \frac{x}{L}, \qquad \theta = \frac{C(x)}{C_0}.
+\]</span> What are the units for <span class="math inline">\(\eta\)</span> and <span class="math inline">\(\theta\)</span>? Since <span class="math inline">\(x\)</span> and <span class="math inline">\(L\)</span> are both lengths, and <span class="math inline">\(C\)</span> and <span class="math inline">\(C_0\)</span> are both concentrations, taking their ratios should lead to a <em>unitless</em>, or <strong>dimensionless</strong>, quantity. Rewriting expressions in terms of nondimensional quantities is quite useful, especially in computational analysis. Rewriting, <span class="math display">\[
+\theta = \frac{C(x)}{C_0} = 1 + \frac{R}{2DC_0} (L^2 - x^2),
+\]</span> and <span class="math display">\[
+\theta = 1+\frac{RL^2}{2DC_0} \left( 1 - \left(\frac{x}{L} \right)^2 \right) = 1+\frac{RL^2}{2DC_0} (1-\eta^2).
+\]</span> What units does the quantity <span class="math inline">\({RL^2}/{2DC_0}\)</span> have? Since it’s multiplied by <span class="math inline">\((1-\eta)^2\)</span> (one dimensionless quantity) to return another dimensionless quantity <span class="math inline">\(\theta\)</span>, that must mean it’s also dimensionless. We call this quantity the <strong>Thiele modulus</strong>: <span class="math display">\[
+\phi = \frac{RL^2}{2DC_0}.
+\]</span> and now we can write <span class="math display">\[
+\theta(\eta) = 1+\phi(1-\eta^2).
+\]</span></p>
+<section id="plotting" class="level3" data-number="6.3.1">
+<h3 data-number="6.3.1" class="anchored" data-anchor-id="plotting"><span class="header-section-number">6.3.1</span> Plotting</h3>
+<div id="7a1893e4" class="cell" data-execution_count="1">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots()</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>thieles <span class="op">=</span> [<span class="op">-</span><span class="fl">0.2</span>, <span class="op">-</span><span class="fl">0.5</span>, <span class="op">-</span><span class="dv">2</span>, <span class="op">-</span><span class="dv">4</span>]</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> thiele <span class="kw">in</span> thieles:</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    xi <span class="op">=</span> np.linspace(<span class="dv">0</span>,<span class="dv">1</span>,<span class="dv">100</span>)</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    theta <span class="op">=</span> <span class="dv">1</span><span class="op">+</span>thiele<span class="op">*</span>(<span class="dv">1</span><span class="op">-</span>xi<span class="op">**</span><span class="dv">2</span>) <span class="co"># calculate theta</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    ax.plot(xi, theta, label<span class="op">=</span><span class="vs">r'</span><span class="dv">$</span><span class="er">\</span><span class="vs">phi</span><span class="dv">$</span><span class="vs"> = '</span><span class="op">+</span><span class="ss">f'</span><span class="sc">{</span>thiele<span class="sc">}</span><span class="ss">'</span>, lw<span class="op">=</span><span class="fl">2.5</span>)</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>ax.set_ylim(<span class="fl">0.0</span>, <span class="fl">1.0</span>)</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>ax.spines[[<span class="st">'top'</span>, <span class="st">'right'</span>]].set_visible(<span class="va">False</span>)</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>ax.legend(fontsize<span class="op">=</span><span class="dv">14</span>)</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>ax.set_xlabel(<span class="vs">r'</span><span class="dv">$</span><span class="er">\</span><span class="vs">eta = x/L</span><span class="dv">$</span><span class="vs">'</span>, fontsize<span class="op">=</span><span class="dv">14</span>)</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>ax.set_ylabel(<span class="vs">r'</span><span class="dv">$</span><span class="ch">\t</span><span class="vs">heta = C</span><span class="kw">(</span><span class="vs">x</span><span class="kw">)</span><span class="vs">/C_0</span><span class="dv">$</span><span class="vs">'</span>, fontsize<span class="op">=</span><span class="dv">14</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display" data-execution_count="1">
+<pre><code>Text(0, 0.5, '$\\theta = C(x)/C_0$')</code></pre>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="dermagraft-derivation_files/figure-html/cell-2-output-2.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
 </section>
-<section id="step-3-non-dimensionalization" class="level3" data-number="5.1.4">
-<h3 data-number="5.1.4" class="anchored" data-anchor-id="step-3-non-dimensionalization"><span class="header-section-number">5.1.4</span> Step 3: Non-Dimensionalization</h3>
-<p>The equation above is correct, but doesn’t give us much insight into how the important parameters (thickness of dermagraft, concentration of oxygen in media, diffusion constant, and reaction rate) control diffusion. Non-dimensional analysis can be very useful for this.</p>
-<p>To non-dimensionalize the equation, we introduce dimensionless variables: - <span class="math inline">\(\xi = \frac{x}{L}\)</span> (dimensionless spatial coordinate), - <span class="math inline">\(\frac{C(x)}{C_0}\)</span> (dimensionless concentration).</p>
-<p>Substituting these into the solution:</p>
-<p><span class="math display">\[
-\frac{C(x)}{C_0} = \frac{\frac{R}{2D}x^2 + C_0 - \frac{R}{2D}L^2}{C_0}
-\]</span></p>
-<p>Simplifying:</p>
-<p><span class="math display">\[
-\frac{C(x)}{C_0} = 1 - \frac{R L^2}{2D C_0} \left( 1 - \left(\frac{x}{L}\right)^2 \right)
-\]</span></p>
 </section>
-<section id="step-4-define-dimensionless-parameter" class="level3" data-number="5.1.5">
-<h3 data-number="5.1.5" class="anchored" data-anchor-id="step-4-define-dimensionless-parameter"><span class="header-section-number">5.1.5</span> Step 4: Define Dimensionless Parameter</h3>
-<p>We can define a dimensionless parameter Thiele as:</p>
-<p><span class="math display">\[
-Thiele = \frac{R L^2}{2D C_0}
-\]</span></p>
-<p>And re-write the equation in non-dimensional form:</p>
-<p><span class="math display">\[
-\frac{C(x)}{C_0} = 1 - Thiele \left( 1 - \left(\xi\right)^2 \right)
-\]</span></p>
+<section id="exercises" class="level2" data-number="6.4">
+<h2 data-number="6.4" class="anchored" data-anchor-id="exercises"><span class="header-section-number">6.4</span> Exercises</h2>
 
 
-</section>
 </section>
 
 </main> <!-- /main -->
@@ -752,8 +833,8 @@ Thiele = \frac{R L^2}{2D C_0}
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../1_dermagraft/ficks-first-law.html" class="pagination-link" aria-label="Fick's first law">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fick’s first law</span></span>
+      <a href="../1_dermagraft/ficks-second-law.html" class="pagination-link" aria-label="Fick's second law">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fick’s second law</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
